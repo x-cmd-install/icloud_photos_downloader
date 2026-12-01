@@ -14,24 +14,24 @@ x install icloud_photos_downloader
 
 ## 代码洞察
 
-合计: **630,200** 行代码（覆盖前 5 种语言、共 **190** 个文件）。
+合计: **632,092** 行代码（覆盖前 5 种语言、共 **198** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Yaml | 603,006 | 0 | 9 | 36 |
-| Python | 25,910 | 1,012 | 3,839 | 121 |
+| Python | 27,802 | 1,024 | 4,089 | 129 |
 | Bash | 368 | 114 | 69 | 22 |
 | Html | 257 | 0 | 4 | 9 |
 | Sh | 203 | 32 | 36 | 2 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.3 / 10**
+总评分: **5.7 / 10**
 
 评分最低的几项:
 
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
@@ -43,27 +43,27 @@ x install icloud_photos_downloader
 ## 发布
 
 - **最新版本**: `v1.35.0` (2026-11-28)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 32 个
 
 ## 流行度
 
-- **Star**: 12,537 · **Fork**: 890 · **开放 issue**: 683 · **贡献者**: 62
+- **Star**: 12,541 · **Fork**: 892 · **开放 issue**: 683 · **贡献者**: 66
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 482 · **开放 PR**: 11 · **已关闭 issue**: 611 · **开放 issue**: 72 · **提交数**: 1370
+- **发布数**: 85 · **已合并 PR**: 492 · **开放 PR**: 10 · **已关闭 issue**: 629 · **开放 issue**: 54 · **提交数**: 1410
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 64 | 3 | 11 | 5 | 69 |
-| last60d | 2026-10-01 | 4 | 97 | 4 | 20 | 7 | 176 |
-| 90d | 2026-09-01 | 4 | 101 | 6 | 21 | 8 | 179 |
-| last180d | 2026-06-03 | 4 | 102 | 7 | 34 | 13 | 181 |
-| 360d | 2025-12-05 | 5 | 105 | 9 | 57 | 20 | 197 |
-| last720d | 2024-12-10 | 27 | 187 | 10 | 162 | 41 | 533 |
+| 30d | 2026-11-01 | 4 | 71 | 2 | 11 | 4 | 86 |
+| last60d | 2026-10-02 | 4 | 107 | 3 | 21 | 6 | 193 |
+| 90d | 2026-09-02 | 4 | 111 | 5 | 22 | 7 | 196 |
+| last180d | 2026-06-04 | 4 | 112 | 6 | 35 | 11 | 198 |
+| 360d | 2025-12-06 | 5 | 115 | 8 | 60 | 16 | 214 |
+| last720d | 2024-12-11 | 27 | 197 | 9 | 174 | 28 | 573 |
 
 ## Release 资产
 
@@ -111,4 +111,4 @@ icloud_photos_downloader 的安装元数据由 [x-cmd/install](https://github.co
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:35:33Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:50:26Z._

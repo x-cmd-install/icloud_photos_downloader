@@ -14,24 +14,24 @@ x install icloud_photos_downloader
 
 ## Code insight
 
-Total: **630,200** lines of code across **190** files in the top 5 languages.
+Total: **632,092** lines of code across **198** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 603,006 | 0 | 9 | 36 |
-| Python | 25,910 | 1,012 | 3,839 | 121 |
+| Python | 27,802 | 1,024 | 4,089 | 129 |
 | Bash | 368 | 114 | 69 | 22 |
 | Html | 257 | 0 | 4 | 9 |
 | Sh | 203 | 32 | 36 | 2 |
 
 ## OpenSSF Scorecard
 
-Overall score: **5.3 / 10**
+Overall score: **5.7 / 10**
 
 Lowest-scoring checks:
 
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.0` (2026-11-28)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 12,537 · **Forks**: 890 · **Open issues**: 683 · **Contributors**: 62
+- **Stars**: 12,541 · **Forks**: 892 · **Open issues**: 683 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 482 · **Open PRs**: 11 · **Closed issues**: 611 · **Open issues**: 72 · **Commits**: 1370
+- **Releases**: 85 · **Merged PRs**: 492 · **Open PRs**: 10 · **Closed issues**: 629 · **Open issues**: 54 · **Commits**: 1410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 64 | 3 | 11 | 5 | 69 |
-| last60d | 2026-10-01 | 4 | 97 | 4 | 20 | 7 | 176 |
-| 90d | 2026-09-01 | 4 | 101 | 6 | 21 | 8 | 179 |
-| last180d | 2026-06-03 | 4 | 102 | 7 | 34 | 13 | 181 |
-| 360d | 2025-12-05 | 5 | 105 | 9 | 57 | 20 | 197 |
-| last720d | 2024-12-10 | 27 | 187 | 10 | 162 | 41 | 533 |
+| 30d | 2026-11-01 | 4 | 71 | 2 | 11 | 4 | 86 |
+| last60d | 2026-10-02 | 4 | 107 | 3 | 21 | 6 | 193 |
+| 90d | 2026-09-02 | 4 | 111 | 5 | 22 | 7 | 196 |
+| last180d | 2026-06-04 | 4 | 112 | 6 | 35 | 11 | 198 |
+| 360d | 2025-12-06 | 5 | 115 | 8 | 60 | 16 | 214 |
+| last720d | 2024-12-11 | 27 | 197 | 9 | 174 | 28 | 573 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for icloud_photos_downloader lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:35:31Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:50:25Z._
