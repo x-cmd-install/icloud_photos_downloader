@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,550 · **Forks**: 891 · **Open issues**: 684 · **Contributors**: 66
+- **Stars**: 12,554 · **Forks**: 892 · **Open issues**: 684 · **Contributors**: 66
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 46 | 1 | 9 | 5 | 89 |
-| last60d | 2026-10-06 | 4 | 109 | 2 | 21 | 6 | 196 |
-| 90d | 2026-09-06 | 4 | 112 | 4 | 22 | 8 | 199 |
-| last180d | 2026-06-08 | 4 | 114 | 5 | 35 | 12 | 201 |
-| 360d | 2025-12-10 | 5 | 117 | 7 | 60 | 15 | 217 |
-| last720d | 2024-12-15 | 27 | 199 | 8 | 175 | 28 | 580 |
+| 30d | 2026-11-06 | 3 | 45 | 1 | 9 | 5 | 69 |
+| last60d | 2026-10-07 | 4 | 109 | 2 | 19 | 6 | 196 |
+| 90d | 2026-09-07 | 4 | 112 | 4 | 22 | 8 | 199 |
+| last180d | 2026-06-09 | 4 | 114 | 5 | 35 | 12 | 201 |
+| 360d | 2025-12-11 | 5 | 117 | 7 | 59 | 15 | 217 |
+| last720d | 2024-12-16 | 27 | 199 | 8 | 175 | 28 | 580 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for icloud_photos_downloader lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:22:59Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:10:56Z._
