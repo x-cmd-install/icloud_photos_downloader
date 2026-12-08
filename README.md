@@ -14,12 +14,12 @@ x install icloud_photos_downloader
 
 ## Code insight
 
-Total: **632,204** lines of code across **199** files in the top 5 languages.
+Total: **632,613** lines of code across **199** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 603,006 | 0 | 9 | 36 |
-| Python | 27,914 | 1,027 | 4,103 | 130 |
+| Python | 28,323 | 1,053 | 4,147 | 130 |
 | Bash | 368 | 114 | 69 | 22 |
 | Html | 257 | 0 | 4 | 9 |
 | Sh | 203 | 32 | 36 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.0` (2026-11-28)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-08
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 12,554 · **Forks**: 892 · **Open issues**: 684 · **Contributors**: 66
+- **Stars**: 12,573 · **Forks**: 895 · **Open issues**: 684 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 494 · **Open PRs**: 9 · **Closed issues**: 630 · **Open issues**: 54 · **Commits**: 1417
+- **Releases**: 85 · **Merged PRs**: 500 · **Open PRs**: 10 · **Closed issues**: 631 · **Open issues**: 53 · **Commits**: 1434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 45 | 1 | 9 | 5 | 69 |
-| last60d | 2026-10-07 | 4 | 109 | 2 | 19 | 6 | 196 |
-| 90d | 2026-09-07 | 4 | 112 | 4 | 22 | 8 | 199 |
-| last180d | 2026-06-09 | 4 | 114 | 5 | 35 | 12 | 201 |
-| 360d | 2025-12-11 | 5 | 117 | 7 | 59 | 15 | 217 |
-| last720d | 2024-12-16 | 27 | 199 | 8 | 175 | 28 | 580 |
+| 30d | 2026-11-08 | 3 | 48 | 2 | 10 | 4 | 78 |
+| last60d | 2026-10-09 | 4 | 115 | 3 | 20 | 5 | 205 |
+| 90d | 2026-09-09 | 4 | 118 | 5 | 23 | 7 | 208 |
+| last180d | 2026-06-11 | 4 | 120 | 6 | 35 | 11 | 210 |
+| 360d | 2025-12-13 | 5 | 123 | 8 | 60 | 14 | 226 |
+| last720d | 2024-12-18 | 27 | 205 | 9 | 175 | 26 | 597 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for icloud_photos_downloader lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:10:56Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:02:44Z._
