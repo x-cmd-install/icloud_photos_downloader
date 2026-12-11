@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3228,
       "digest": "sha256:7d07b9fd334f4fd67b9b02fcd709d67cb5b33eb1cb3fea5558f9ea85c026cb71",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-09T10:26:26Z",
       "updated_at": "2026-12-09T10:26:26Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/compatibility-1.36.0.md"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 37505744,
       "digest": "sha256:01426c2dff6c8d00e20107379c5e1fe8bb6989f52d77bf1edc0a920f80c93d8d",
-      "download_count": 18,
+      "download_count": 29,
       "created_at": "2026-12-09T10:26:24Z",
       "updated_at": "2026-12-09T10:26:25Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloud-1.36.0-linux-amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 18377664,
       "digest": "sha256:d81b87419176f7300c052bbd34186753b210c905261fab5c020e3046d02a0708",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-09T10:26:11Z",
       "updated_at": "2026-12-09T10:26:12Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloud-1.36.0-macos-amd64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 19727712,
       "digest": "sha256:a5bca8264ae9beae75dd999f4ce1e4bb84503a765ca893488b131a20d0cc785a",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-09T10:26:09Z",
       "updated_at": "2026-12-09T10:26:10Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloud-1.36.0-macos-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20426725,
       "digest": "sha256:1562f9e446a5b13b41603c84c17944b7fe7d26e3e033b997cb9804c00a4ebf88",
-      "download_count": 31,
+      "download_count": 53,
       "created_at": "2026-12-09T10:26:06Z",
       "updated_at": "2026-12-09T10:26:08Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloud-1.36.0-windows-amd64.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 39375696,
       "digest": "sha256:e6236509f6fb4ec7b381ee1c1c1c4ab4100ec17a0f6690148d425062d6be88e9",
-      "download_count": 67,
+      "download_count": 158,
       "created_at": "2026-12-09T10:26:04Z",
       "updated_at": "2026-12-09T10:26:06Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-linux-amd64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 38513576,
       "digest": "sha256:e2843393eb69562196878f283fec2425d9fb111dee96097645698b840d745dac",
-      "download_count": 12,
+      "download_count": 19,
       "created_at": "2026-12-09T10:25:58Z",
       "updated_at": "2026-12-09T10:26:00Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-linux-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 22151168,
       "digest": "sha256:a73161f5383935c51e9d90db456f1a9320d80dbf44ea36cd7559f88f70634179",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-09T10:25:56Z",
       "updated_at": "2026-12-09T10:25:58Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-linux-musl-amd64"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 20096592,
       "digest": "sha256:3888e42e4bfa475a5252d5dcd0c38c22a4c716ac2f0032ca54aa2a251b6abb2b",
-      "download_count": 11,
+      "download_count": 15,
       "created_at": "2026-12-09T10:25:50Z",
       "updated_at": "2026-12-09T10:25:51Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-macos-amd64"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 21445264,
       "digest": "sha256:de5d7923b7a738da08e1bce701805117007feedcbe95a0d1cd578a9cae6499eb",
-      "download_count": 17,
+      "download_count": 25,
       "created_at": "2026-12-09T10:25:48Z",
       "updated_at": "2026-12-09T10:25:49Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-macos-arm64"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 41851927,
       "digest": "sha256:4d6056228946a20cb96fd20e18c2a74fdfa1ebc62609ce72f6df98c6fcb9a9c9",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-09T10:25:13Z",
       "updated_at": "2026-12-09T10:25:15Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-py2.py3-none-musllinux_1_2_x86_64.whl"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 264144,
       "digest": "sha256:84e7fe8f6db5e1f9a0749df6e16649e88921ed8fd6a9ce9de13c1e7f7067ab3c",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-09T10:25:09Z",
       "updated_at": "2026-12-09T10:25:09Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-py3-none-any.whl"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 22192044,
       "digest": "sha256:3b148e41b9b5d9d2f74f273dab4cbbddb4cd79a34a858d63f3edae008686a217",
-      "download_count": 77,
+      "download_count": 139,
       "created_at": "2026-12-09T10:25:06Z",
       "updated_at": "2026-12-09T10:25:08Z",
       "browser_download_url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.0/icloudpd-1.36.0-windows-amd64.exe"
