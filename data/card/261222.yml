@@ -1,0 +1,161 @@
+about:
+  description: "A command-line tool to download photos from iCloud"
+  license: MIT
+  homepage: https://icloud-photos-downloader.github.io/icloud_photos_downloader/
+  head: f380b94
+  archived: false
+  latestVersion: "v1.36.2"
+  latestRelease: "v1.36.2"
+  latestPrerelease: ""
+  collectedAt: 2026-12-22T07:06:53Z
+timeline:
+  created: 2016-05-13
+  lastCommit: 2026-12-15
+  lastVersion: 2026-12-12
+  lastRelease: 2026-12-12
+  lastPrerelease: 
+popularity:
+  star: 12643
+  watcher: 109
+  fork: 900
+  release: 88
+  contributor: 70
+  pullRequest: 732
+  issue: 693
+language:
+  Python: 1385958
+  Shell: 34402
+  HTML: 23105
+  JavaScript: 2435
+  Dockerfile: 1643
+  CSS: 94
+  jq: 89
+totalBytes: 1447726
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 4
+    mergedPR: 52
+    openPR: 6
+    closedIssue: 3
+    openIssue: 9
+    commit: 75
+  last60d:
+    since: 2026-10-23
+    release: 7
+    mergedPR: 138
+    openPR: 7
+    closedIssue: 19
+    openIssue: 11
+    commit: 210
+  last90d:
+    since: 2026-09-23
+    release: 7
+    mergedPR: 143
+    openPR: 8
+    closedIssue: 24
+    openIssue: 14
+    commit: 242
+  last180d:
+    since: 2026-06-25
+    release: 7
+    mergedPR: 145
+    openPR: 10
+    closedIssue: 35
+    openIssue: 16
+    commit: 244
+  last360d:
+    since: 2025-12-27
+    release: 8
+    mergedPR: 148
+    openPR: 12
+    closedIssue: 63
+    openIssue: 20
+    commit: 258
+  last720d:
+    since: 2025-01-01
+    release: 29
+    mergedPR: 225
+    openPR: 13
+    closedIssue: 171
+    openIssue: 32
+    commit: 645
+total:
+  release: 88
+  mergedPR: 525
+  openPR: 14
+  closedIssue: 634
+  openIssue: 59
+  commit: 1489
+---
+path: /home/runner/.x-repo/github.com/icloud-photos-downloader/icloud_photos_downloader
+collectedAt: 2026-12-22T07:06:58Z
+loc:
+  Yaml:
+    code: 603006
+    comments: 0
+    blanks: 9
+    files: 36
+  Python:
+    code: 29873
+    comments: 1127
+    blanks: 4397
+    files: 139
+  Bash:
+    code: 368
+    comments: 114
+    blanks: 69
+    files: 22
+  Html:
+    code: 257
+    comments: 0
+    blanks: 4
+    files: 9
+  Sh:
+    code: 203
+    comments: 32
+    blanks: 36
+    files: 2
+  Json:
+    code: 169
+    comments: 0
+    blanks: 0
+    files: 8
+  Toml:
+    code: 152
+    comments: 14
+    blanks: 18
+    files: 2
+  JavaScript:
+    code: 83
+    comments: 7
+    blanks: 0
+    files: 6
+  Dockerfile:
+    code: 43
+    comments: 4
+    blanks: 6
+    files: 1
+  Css:
+    code: 9
+    comments: 46
+    blanks: 1
+    files: 9
+  Markdown:
+    code: 0
+    comments: 2206
+    blanks: 982
+    files: 30
+  Text:
+    code: 0
+    comments: 1
+    blanks: 0
+    files: 2
+total:
+  code: 634198
+  comments: 3558
+  blanks: 5523
+  files: 266
+---
+
+---
