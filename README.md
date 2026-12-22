@@ -24,16 +24,6 @@ Total: **634,163** lines of code across **208** files in the top 5 languages.
 | Html | 257 | 0 | 4 | 9 |
 | Sh | 203 | 32 | 36 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.7 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/icloud-photos-downloader/icloud_photos_downloader>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,634 · **Forks**: 900 · **Open issues**: 693 · **Contributors**: 70
+- **Stars**: 12,643 · **Forks**: 900 · **Open issues**: 693 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 525 · **Open PRs**: 12 · **Closed issues**: 634 · **Open issues**: 59 · **Commits**: 1489
+- **Releases**: 88 · **Merged PRs**: 525 · **Open PRs**: 14 · **Closed issues**: 634 · **Open issues**: 59 · **Commits**: 1489
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 52 | 4 | 3 | 10 | 75 |
-| last60d | 2026-10-22 | 7 | 138 | 5 | 19 | 11 | 210 |
-| 90d | 2026-09-22 | 7 | 143 | 6 | 24 | 14 | 242 |
-| last180d | 2026-06-24 | 7 | 145 | 8 | 35 | 16 | 244 |
-| 360d | 2025-12-26 | 8 | 148 | 10 | 63 | 20 | 258 |
-| last720d | 2024-12-31 | 29 | 227 | 11 | 172 | 32 | 645 |
+| 30d | 2026-11-22 | 4 | 52 | 6 | 3 | 9 | 75 |
+| last60d | 2026-10-23 | 7 | 138 | 7 | 19 | 11 | 210 |
+| 90d | 2026-09-23 | 7 | 143 | 8 | 24 | 14 | 242 |
+| last180d | 2026-06-25 | 7 | 145 | 10 | 35 | 16 | 244 |
+| 360d | 2025-12-27 | 8 | 148 | 12 | 63 | 20 | 258 |
+| last720d | 2025-01-01 | 29 | 225 | 13 | 171 | 32 | 645 |
 
 ## Release assets
 
@@ -111,4 +101,4 @@ Install metadata for icloud_photos_downloader lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:37:24Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:07:05Z._

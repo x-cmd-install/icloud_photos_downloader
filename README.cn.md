@@ -24,16 +24,6 @@ x install icloud_photos_downloader
 | Html | 257 | 0 | 4 | 9 |
 | Sh | 203 | 32 | 36 | 2 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.7 / 10**
-
-评分最低的几项:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/icloud-photos-downloader/icloud_photos_downloader>
@@ -48,22 +38,22 @@ x install icloud_photos_downloader
 
 ## 流行度
 
-- **Star**: 12,634 · **Fork**: 900 · **开放 issue**: 693 · **贡献者**: 70
+- **Star**: 12,643 · **Fork**: 900 · **开放 issue**: 693 · **贡献者**: 70
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 525 · **开放 PR**: 12 · **已关闭 issue**: 634 · **开放 issue**: 59 · **提交数**: 1489
+- **发布数**: 88 · **已合并 PR**: 525 · **开放 PR**: 14 · **已关闭 issue**: 634 · **开放 issue**: 59 · **提交数**: 1489
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 52 | 4 | 3 | 10 | 75 |
-| last60d | 2026-10-22 | 7 | 138 | 5 | 19 | 11 | 210 |
-| 90d | 2026-09-22 | 7 | 143 | 6 | 24 | 14 | 242 |
-| last180d | 2026-06-24 | 7 | 145 | 8 | 35 | 16 | 244 |
-| 360d | 2025-12-26 | 8 | 148 | 10 | 63 | 20 | 258 |
-| last720d | 2024-12-31 | 29 | 227 | 11 | 172 | 32 | 645 |
+| 30d | 2026-11-22 | 4 | 52 | 6 | 3 | 9 | 75 |
+| last60d | 2026-10-23 | 7 | 138 | 7 | 19 | 11 | 210 |
+| 90d | 2026-09-23 | 7 | 143 | 8 | 24 | 14 | 242 |
+| last180d | 2026-06-25 | 7 | 145 | 10 | 35 | 16 | 244 |
+| 360d | 2025-12-27 | 8 | 148 | 12 | 63 | 20 | 258 |
+| last720d | 2025-01-01 | 29 | 225 | 13 | 171 | 32 | 645 |
 
 ## Release 资产
 
@@ -111,4 +101,4 @@ icloud_photos_downloader 的安装元数据由 [x-cmd/install](https://github.co
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:37:25Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:07:06Z._
