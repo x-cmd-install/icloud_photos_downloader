@@ -14,12 +14,12 @@ x install icloud_photos_downloader
 
 ## 代码洞察
 
-合计: **636,949** 行代码（覆盖前 5 种语言、共 **212** 个文件）。
+合计: **637,185** 行代码（覆盖前 5 种语言、共 **214** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Yaml | 603,006 | 0 | 9 | 36 |
-| Python | 32,659 | 1,211 | 4,756 | 143 |
+| Python | 32,895 | 1,221 | 4,792 | 145 |
 | Bash | 368 | 114 | 69 | 22 |
 | Html | 257 | 0 | 4 | 9 |
 | Sh | 203 | 32 | 36 | 2 |
@@ -42,65 +42,65 @@ x install icloud_photos_downloader
 
 ## 发布
 
-- **最新版本**: `v1.36.2` (2026-12-12)
-- **最近提交**: 2026-12-27
+- **最新版本**: `v1.37.0` (2026-12-27)
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 32 个
 
 ## 流行度
 
-- **Star**: 12,661 · **Fork**: 901 · **开放 issue**: 693 · **贡献者**: 71
+- **Star**: 12,669 · **Fork**: 904 · **开放 issue**: 694 · **贡献者**: 73
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 532 · **开放 PR**: 13 · **已关闭 issue**: 634 · **开放 issue**: 59 · **提交数**: 1496
+- **发布数**: 89 · **已合并 PR**: 537 · **开放 PR**: 14 · **已关闭 issue**: 636 · **开放 issue**: 58 · **提交数**: 1501
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 53 | 5 | 3 | 9 | 48 |
-| last60d | 2026-10-28 | 7 | 137 | 6 | 17 | 11 | 153 |
-| 90d | 2026-09-28 | 7 | 150 | 7 | 24 | 13 | 246 |
-| last180d | 2026-06-30 | 7 | 152 | 9 | 35 | 16 | 251 |
-| 360d | 2026-01-01 | 8 | 155 | 11 | 60 | 20 | 264 |
-| last720d | 2025-01-06 | 29 | 232 | 12 | 168 | 31 | 651 |
+| 30d | 2026-11-28 | 5 | 57 | 6 | 5 | 7 | 53 |
+| last60d | 2026-10-29 | 8 | 131 | 7 | 19 | 10 | 158 |
+| 90d | 2026-09-29 | 8 | 153 | 8 | 26 | 12 | 251 |
+| last180d | 2026-07-01 | 8 | 157 | 10 | 37 | 15 | 256 |
+| 360d | 2026-01-02 | 9 | 160 | 11 | 61 | 19 | 269 |
+| last720d | 2025-01-07 | 30 | 237 | 13 | 170 | 30 | 656 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [compatibility-1.36.2.md](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/compatibility-1.36.2.md) | 3.2 KiB | `other` |
-| [icloud-1.36.2-linux-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-linux-amd64) | 35.8 MiB | `native/linux/x64` |
-| [icloud-1.36.2-linux-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-linux-arm32v7) | 33.3 MiB | `native/linux/arm` |
-| [icloud-1.36.2-linux-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-linux-arm64) | 35.0 MiB | `native/linux/arm64` |
-| [icloud-1.36.2-linux-musl-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-linux-musl-amd64) | 19.5 MiB | `native/linux/x64/musl` |
-| [icloud-1.36.2-linux-musl-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-linux-musl-arm32v7) | 16.0 MiB | `native/linux/arm/musl` |
-| [icloud-1.36.2-linux-musl-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-linux-musl-arm64) | 19.6 MiB | `native/linux/arm64/musl` |
-| [icloud-1.36.2-macos-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-macos-amd64) | 17.5 MiB | `native/darwin/x64` |
-| [icloud-1.36.2-macos-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-macos-arm64) | 18.8 MiB | `native/darwin/arm64` |
-| [icloud-1.36.2-windows-amd64.exe](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-windows-amd64.exe) | 19.5 MiB | `native/win/x64` |
-| [icloudpd-1.36.2-linux-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-linux-amd64) | 37.6 MiB | `native/linux/x64` |
-| [icloudpd-1.36.2-linux-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-linux-arm32v7) | 35.1 MiB | `native/linux/arm` |
-| [icloudpd-1.36.2-linux-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-linux-arm64) | 36.7 MiB | `native/linux/arm64` |
-| [icloudpd-1.36.2-linux-musl-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-linux-musl-amd64) | 21.1 MiB | `native/linux/x64/musl` |
-| [icloudpd-1.36.2-linux-musl-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-linux-musl-arm32v7) | 17.6 MiB | `native/linux/arm/musl` |
-| [icloudpd-1.36.2-linux-musl-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-linux-musl-arm64) | 21.2 MiB | `native/linux/arm64/musl` |
-| [icloudpd-1.36.2-macos-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-macos-amd64) | 19.2 MiB | `native/darwin/x64` |
-| [icloudpd-1.36.2-macos-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-macos-arm64) | 20.5 MiB | `native/darwin/arm64` |
-| [icloudpd-1.36.2-oci.tar](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-oci.tar) | 245.8 MiB | `other` |
-| [icloudpd-1.36.2-py2.py3-none-macosx_13_0_arm64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-macosx_13_0_arm64.whl) | 38.5 MiB | `native/darwin/arm64` |
-| [icloudpd-1.36.2-py2.py3-none-macosx_13_0_x86_64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-macosx_13_0_x86_64.whl) | 36.0 MiB | `native/darwin/x64` |
-| [icloudpd-1.36.2-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl) | 73.2 MiB | `native/linux/x64` |
-| [icloudpd-1.36.2-py2.py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 71.5 MiB | `native/linux/arm64` |
-| [icloudpd-1.36.2-py2.py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl) | 68.1 MiB | `native/linux/arm` |
-| [icloudpd-1.36.2-py2.py3-none-musllinux_1_2_aarch64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-musllinux_1_2_aarch64.whl) | 40.1 MiB | `native/linux/arm64/musl` |
-| [icloudpd-1.36.2-py2.py3-none-musllinux_1_2_armv7l.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-musllinux_1_2_armv7l.whl) | 32.9 MiB | `native/linux/arm/musl` |
-| [icloudpd-1.36.2-py2.py3-none-musllinux_1_2_x86_64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-musllinux_1_2_x86_64.whl) | 39.9 MiB | `native/linux/x64/musl` |
-| [icloudpd-1.36.2-py2.py3-none-win_amd64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py2.py3-none-win_amd64.whl) | 39.8 MiB | `other` |
-| [icloudpd-1.36.2-py3-none-any.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-py3-none-any.whl) | 260.6 KiB | `other` |
-| [icloudpd-1.36.2-windows-amd64.exe](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloudpd-1.36.2-windows-amd64.exe) | 21.2 MiB | `native/win/x64` |
-| [notes-1.36.2.md](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/notes-1.36.2.md) | 7.2 KiB | `other` |
-| [tzlc-1.36.2.md](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/tzlc-1.36.2.md) | 3.3 KiB | `other` |
+| [compatibility-1.37.0.md](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/compatibility-1.37.0.md) | 3.2 KiB | `other` |
+| [icloud-1.37.0-linux-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-linux-amd64) | 35.8 MiB | `native/linux/x64` |
+| [icloud-1.37.0-linux-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-linux-arm32v7) | 33.3 MiB | `native/linux/arm` |
+| [icloud-1.37.0-linux-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-linux-arm64) | 35.0 MiB | `native/linux/arm64` |
+| [icloud-1.37.0-linux-musl-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-linux-musl-amd64) | 19.5 MiB | `native/linux/x64/musl` |
+| [icloud-1.37.0-linux-musl-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-linux-musl-arm32v7) | 16.0 MiB | `native/linux/arm/musl` |
+| [icloud-1.37.0-linux-musl-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-linux-musl-arm64) | 19.6 MiB | `native/linux/arm64/musl` |
+| [icloud-1.37.0-macos-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-macos-amd64) | 17.5 MiB | `native/darwin/x64` |
+| [icloud-1.37.0-macos-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-macos-arm64) | 18.8 MiB | `native/darwin/arm64` |
+| [icloud-1.37.0-windows-amd64.exe](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloud-1.37.0-windows-amd64.exe) | 19.4 MiB | `native/win/x64` |
+| [icloudpd-1.37.0-linux-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-linux-amd64) | 37.6 MiB | `native/linux/x64` |
+| [icloudpd-1.37.0-linux-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-linux-arm32v7) | 35.1 MiB | `native/linux/arm` |
+| [icloudpd-1.37.0-linux-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-linux-arm64) | 36.8 MiB | `native/linux/arm64` |
+| [icloudpd-1.37.0-linux-musl-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-linux-musl-amd64) | 21.1 MiB | `native/linux/x64/musl` |
+| [icloudpd-1.37.0-linux-musl-arm32v7](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-linux-musl-arm32v7) | 17.6 MiB | `native/linux/arm/musl` |
+| [icloudpd-1.37.0-linux-musl-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-linux-musl-arm64) | 21.2 MiB | `native/linux/arm64/musl` |
+| [icloudpd-1.37.0-macos-amd64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-macos-amd64) | 19.2 MiB | `native/darwin/x64` |
+| [icloudpd-1.37.0-macos-arm64](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-macos-arm64) | 20.4 MiB | `native/darwin/arm64` |
+| [icloudpd-1.37.0-oci.tar](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-oci.tar) | 245.9 MiB | `other` |
+| [icloudpd-1.37.0-py2.py3-none-macosx_13_0_arm64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-macosx_13_0_arm64.whl) | 38.4 MiB | `native/darwin/arm64` |
+| [icloudpd-1.37.0-py2.py3-none-macosx_13_0_x86_64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-macosx_13_0_x86_64.whl) | 36.0 MiB | `native/darwin/x64` |
+| [icloudpd-1.37.0-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl) | 73.2 MiB | `native/linux/x64` |
+| [icloudpd-1.37.0-py2.py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl) | 71.6 MiB | `native/linux/arm64` |
+| [icloudpd-1.37.0-py2.py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-manylinux2014_armv7l.manylinux_2_17_armv7l.whl) | 68.2 MiB | `native/linux/arm` |
+| [icloudpd-1.37.0-py2.py3-none-musllinux_1_2_aarch64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-musllinux_1_2_aarch64.whl) | 40.1 MiB | `native/linux/arm64/musl` |
+| [icloudpd-1.37.0-py2.py3-none-musllinux_1_2_armv7l.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-musllinux_1_2_armv7l.whl) | 32.9 MiB | `native/linux/arm/musl` |
+| [icloudpd-1.37.0-py2.py3-none-musllinux_1_2_x86_64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-musllinux_1_2_x86_64.whl) | 39.9 MiB | `native/linux/x64/musl` |
+| [icloudpd-1.37.0-py2.py3-none-win_amd64.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py2.py3-none-win_amd64.whl) | 39.8 MiB | `other` |
+| [icloudpd-1.37.0-py3-none-any.whl](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-py3-none-any.whl) | 270.0 KiB | `other` |
+| [icloudpd-1.37.0-windows-amd64.exe](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/icloudpd-1.37.0-windows-amd64.exe) | 21.2 MiB | `native/win/x64` |
+| [notes-1.37.0.md](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/notes-1.37.0.md) | 11.6 KiB | `other` |
+| [tzlc-1.37.0.md](https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.37.0/tzlc-1.37.0.md) | 3.4 KiB | `other` |
 
 ## 改进这些数据
 
@@ -111,4 +111,4 @@ icloud_photos_downloader 的安装元数据由 [x-cmd/install](https://github.co
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:45:10Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:29:55Z._
