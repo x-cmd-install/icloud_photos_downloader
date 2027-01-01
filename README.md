@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,679 · **Forks**: 906 · **Open issues**: 697 · **Contributors**: 75
+- **Stars**: 12,680 · **Forks**: 906 · **Open issues**: 697 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 548 · **Open PRs**: 13 · **Closed issues**: 638 · **Open issues**: 59 · **Commits**: 1512
+- **Releases**: 90 · **Merged PRs**: 548 · **Open PRs**: 15 · **Closed issues**: 638 · **Open issues**: 59 · **Commits**: 1512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 5 | 53 | 6 | 6 | 8 | 64 |
-| last60d | 2026-11-01 | 9 | 126 | 6 | 18 | 11 | 169 |
-| 90d | 2026-10-02 | 9 | 162 | 7 | 28 | 13 | 262 |
-| last180d | 2026-07-04 | 9 | 168 | 9 | 39 | 16 | 267 |
-| 360d | 2026-01-05 | 10 | 171 | 10 | 62 | 20 | 280 |
-| last720d | 2025-01-10 | 31 | 246 | 12 | 170 | 31 | 665 |
+| 30d | 2026-12-02 | 5 | 53 | 8 | 5 | 8 | 64 |
+| last60d | 2026-11-02 | 9 | 123 | 8 | 17 | 11 | 169 |
+| 90d | 2026-10-03 | 9 | 162 | 9 | 28 | 13 | 262 |
+| last180d | 2026-07-05 | 9 | 168 | 11 | 39 | 16 | 267 |
+| 360d | 2026-01-06 | 10 | 171 | 12 | 60 | 20 | 280 |
+| last720d | 2025-01-11 | 31 | 245 | 14 | 170 | 31 | 664 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for icloud_photos_downloader lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:40Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:58:24Z._
